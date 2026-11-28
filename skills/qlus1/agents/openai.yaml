@@ -1,0 +1,4 @@
+interface:
+  display_name: "qlus1"
+  short_description: "为大一学生定制可执行的课程学习计划和时间安排，按学习反馈滚动调整"
+  default_prompt: "使用 $qlus1，根据我的课程、教材和课表帮我制定或调整大一学习计划与时间表。"

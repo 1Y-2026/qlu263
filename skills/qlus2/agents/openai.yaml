@@ -1,0 +1,4 @@
+interface:
+  display_name: "qlus2"
+  short_description: "用白话和例子讲解学习方法，耐心辅导学习卡点、拖延和考前压力"
+  default_prompt: "使用 $qlus2，解释我不懂的学习方法，或陪我梳理眼下的学习困难。"
